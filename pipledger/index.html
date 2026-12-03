@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - PipLedger</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.7; min-height: 100vh; }
+    header { background: linear-gradient(135deg, #1a1f2e 0%, #0d1117 100%); border-bottom: 1px solid #30363d; padding: 40px 24px 32px; text-align: center; }
+    header h1 { font-size: clamp(1.4rem, 4vw, 1.9rem); font-weight: 700; color: #f0f6fc; margin-bottom: 6px; }
+    header .subtitle { font-size: 0.9rem; color: #8b949e; }
+    header .effective-date { display: inline-block; margin-top: 12px; background: #161b22; border: 1px solid #30363d; border-radius: 20px; padding: 4px 14px; font-size: 0.8rem; color: #58a6ff; }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+    .toc { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 20px 24px; margin-bottom: 48px; }
+    .toc h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: #8b949e; margin-bottom: 12px; }
+    .toc ol { padding-left: 18px; }
+    .toc li { margin: 6px 0; }
+    .toc a { color: #58a6ff; text-decoration: none; font-size: 0.9rem; }
+    .toc a:hover { text-decoration: underline; }
+    section { margin-bottom: 44px; scroll-margin-top: 24px; }
+    section h2 { font-size: 1.1rem; font-weight: 600; color: #f0f6fc; padding-bottom: 8px; border-bottom: 1px solid #21262d; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    section h2 .section-num { background: #1d9bf0; color: #fff; font-size: 0.72rem; font-weight: 700; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    section h3 { font-size: 0.95rem; font-weight: 600; color: #c9d1d9; margin: 16px 0 8px; }
+    p { color: #c9d1d9; font-size: 0.95rem; margin-bottom: 12px; }
+    ul, ol { padding-left: 20px; margin-bottom: 12px; }
+    li { color: #c9d1d9; font-size: 0.95rem; margin: 6px 0; }
+    .highlight-box { background: #0c2d48; border-left: 3px solid #1d9bf0; border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 16px 0; }
+    .highlight-box p { margin: 0; color: #a5d6ff; font-size: 0.9rem; }
+    .permission-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 14px 18px; margin: 10px 0; }
+    .permission-card .perm-name { font-family: monospace; font-size: 0.82rem; color: #7ee787; display: block; margin-bottom: 4px; }
+    .permission-card p { margin: 0; font-size: 0.88rem; color: #8b949e; }
+    .third-party-card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px; margin: 16px 0; }
+    .third-party-card h3 { margin-top: 0; color: #f0f6fc; }
+    .third-party-card .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .third-party-card .links a { color: #58a6ff; font-size: 0.85rem; text-decoration: none; border: 1px solid #30363d; border-radius: 6px; padding: 4px 10px; }
+    .contact-box { background: linear-gradient(135deg, #0c2d48, #0d1117); border: 1px solid #1d9bf0; border-radius: 10px; padding: 24px; text-align: center; }
+    .contact-box p { margin-bottom: 8px; }
+    .contact-box a { color: #1d9bf0; font-weight: 600; text-decoration: none; font-size: 1rem; }
+    footer { text-align: center; padding: 24px; border-top: 1px solid #21262d; font-size: 0.8rem; color: #484f58; }
+    @media (max-width: 480px) { header { padding: 28px 16px 24px; } main { padding: 32px 16px 60px; } }
+  </style>
+</head>
+<body>
+<header>
+  <h1>PipLedger</h1>
+  <p class="subtitle">Privacy Policy</p>
+  <span class="effective-date">Effective Date: December 3, 2026</span>
+</header>
+<main>
+  <div class="toc">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#s1">Overview &amp; Local-First Design</a></li>
+      <li><a href="#s2">Information Stored on Your Device</a></li>
+      <li><a href="#s3">Public Exchange Rate Requests</a></li>
+      <li><a href="#s4">Advertising &amp; Consent (Google AdMob &amp; UMP)</a></li>
+      <li><a href="#s5">App Permissions</a></li>
+      <li><a href="#s6">Data Retention, Backups &amp; Deletion</a></li>
+      <li><a href="#s7">Intended Audience &amp; Children's Privacy</a></li>
+      <li><a href="#s8">Changes to This Policy</a></li>
+      <li><a href="#s9">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <section id="s1">
+    <h2><span class="section-num">1</span> Overview &amp; Local-First Design</h2>
+    <p>Tech2U Savannah ("we", "our", or "us") built <strong>PipLedger</strong> (<code>com.tech2u.pipledger</code>) as a local-first forex trading journal and prop firm rule tracker. This Privacy Policy explains how data is handled when you use the app.</p>
+    <div class="highlight-box">
+      <p>PipLedger requires no account, no sign-up, and no broker login. We do not operate a backend server and we never upload, read, or sell your trading journal, account balances, or chart screenshots.</p>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span class="section-num">2</span> Information Stored on Your Device</h2>
+    <p>All journal data you enter or import is stored locally in an on-device SQLite database and app preferences:</p>
+    <ul>
+      <li>Trading accounts, prop firm rules (daily loss limits, drawdown floors, profit targets), and initial balances.</li>
+      <li>Trade logs, entry/exit prices, lot sizes, P&amp;L, strategy checklists, trade ideas, notes, and attached chart screenshots.</li>
+      <li>Imported MT4/MT5/CSV statement records (parsed entirely on your device).</li>
+      <li>App preferences such as theme mode and optional daily morning reminder time.</li>
+    </ul>
+    <p>This data never leaves your phone unless you explicitly export a ZIP backup, CSV file, or PDF report using the Android share/save sheet.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="section-num">3</span> Public Exchange Rate Requests</h2>
+    <p>To convert quote currencies to your account currency when needed, PipLedger fetches public European Central Bank (ECB) reference exchange rates from <code>api.frankfurter.dev</code>.</p>
+    <p>These requests contain no user identifiers, account details, or trade data. If you are offline, PipLedger falls back to bundled reference rates.</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="section-num">4</span> Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+    <p>PipLedger displays advertisements via the <strong>Google Mobile Ads SDK (AdMob)</strong>. Before requesting or loading any ads, PipLedger runs Google's <strong>User Messaging Platform (UMP)</strong> consent flow where required by regional privacy laws (including EU/UK GDPR, Swiss DPA, and US state privacy laws).</p>
+    <div class="third-party-card">
+      <h3>Google AdMob &amp; UMP SDK</h3>
+      <p>Depending on your consent choices and region, the Google Mobile Ads SDK may automatically collect and share the following data types with Google and its ad partners for advertising, analytics, and fraud prevention (all transmitted over encrypted HTTPS):</p>
+      <ul>
+        <li><strong>Device or other IDs:</strong> Android Advertising ID (AdID) and App Set ID.</li>
+        <li><strong>Approximate location:</strong> Derived from IP address.</li>
+        <li><strong>App activity:</strong> App interactions such as ad views, clicks, and launches.</li>
+        <li><strong>App info and performance:</strong> Diagnostics, crash logs, and ad-loading performance metrics.</li>
+      </ul>
+      <p>You can update or withdraw your consent at any time inside PipLedger via <strong>More &rarr; Ads &rarr; Ad privacy choices</strong> (when applicable in your region), or reset/opt out of personalized ads in your Android device settings.</p>
+      <div class="links">
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Data Disclosure</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="s5">
+    <h2><span class="section-num">5</span> App Permissions</h2>
+    <div class="permission-card">
+      <span class="perm-name">android.permission.INTERNET</span>
+      <p>Used to fetch public ECB exchange rates from frankfurter.dev and to load advertisements via Google AdMob.</p>
+    </div>
+    <div class="permission-card">
+      <span class="perm-name">android.permission.POST_NOTIFICATIONS</span>
+      <p>Optional. Used only if you enable the daily morning trading reminder.</p>
+    </div>
+    <div class="permission-card">
+      <span class="perm-name">android.permission.RECEIVE_BOOT_COMPLETED</span>
+      <p>Used to re-schedule your optional local morning reminder after your device restarts.</p>
+    </div>
+    <div class="permission-card">
+      <span class="perm-name">com.google.android.gms.permission.AD_ID</span>
+      <p>Included by the Google Mobile Ads SDK to access the Android Advertising ID in accordance with your UMP consent status and device ad settings.</p>
+    </div>
+  </section>
+
+  <section id="s6">
+    <h2><span class="section-num">6</span> Data Retention, Backups &amp; Deletion</h2>
+    <p>Because PipLedger has no user accounts or remote servers, you have complete control over your data:</p>
+    <ul>
+      <li><strong>In-app deletion:</strong> You can delete individual trades, accounts, ideas, or checklists directly within the app.</li>
+      <li><strong>Complete removal:</strong> Uninstalling PipLedger permanently deletes the local SQLite database, preferences, and cached screenshots from your device.</li>
+      <li><strong>User-exported backups:</strong> ZIP backups, CSV exports, and PDF reports you create are saved to locations you choose and remain under your control.</li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <h2><span class="section-num">7</span> Intended Audience &amp; Children's Privacy</h2>
+    <p>PipLedger is a financial record-keeping tool intended for adults (18+) who trade financial markets. It is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.</p>
+  </section>
+
+  <section id="s8">
+    <h2><span class="section-num">8</span> Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.</p>
+  </section>
+
+  <section id="s9">
+    <h2><span class="section-num">9</span> Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or your privacy choices, please contact us:</p>
+    <div class="contact-box">
+      <p><strong>Tech2U Savannah</strong></p>
+      <a href="mailto:developer.tech2u@gmail.com">developer.tech2u@gmail.com</a>
+    </div>
+  </section>
+</main>
+<footer>2026 PipLedger - Tech2U Savannah - All rights reserved.</footer>
+</body>
+</html>
