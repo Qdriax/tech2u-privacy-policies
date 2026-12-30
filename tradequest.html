@@ -42,19 +42,19 @@
 <header>
   <h1>TradeQuest</h1>
   <p class="subtitle">Candlestick Trading Bible & Chart Trainer — Privacy Policy</p>
-  <span class="effective-date">Effective Date: September 10, 2026</span>
+  <span class="effective-date">Effective Date: December 30, 2026</span>
 </header>
 <main>
   <div class="toc">
     <h2>Table of Contents</h2>
     <ol>
       <li><a href="#s1">Introduction & Offline-First Privacy Architecture</a></li>
-      <li><a href="#s2">Information We Do Not Collect</a></li>
+      <li><a href="#s2">Information We Do and Do Not Collect</a></li>
       <li><a href="#s3">Local Data Storage & Progress Tracking</a></li>
       <li><a href="#s4">Device Permissions & Technical Justifications</a></li>
       <li><a href="#s5">Advertising & Google UMP Consent Framework</a></li>
-      <li><a href="#s6">In-App Purchases (TradeQuest Pro)</a></li>
-      <li><a href="#s7">External Partner Broker Links (Affiliate Transparency)</a></li>
+      <li><a href="#s6">In-App Purchases</a></li>
+      <li><a href="#s7">External Links</a></li>
       <li><a href="#s8">Educational Simulator & Financial Disclaimer</a></li>
       <li><a href="#s9">Children's Privacy (COPPA & GDPR-K Compliance)</a></li>
       <li><a href="#s10">Global Privacy Rights (GDPR, UK GDPR, CCPA/CPRA)</a></li>
@@ -66,19 +66,24 @@
     <h2><span class="section-num">1</span>Introduction & Offline-First Privacy Architecture</h2>
     <p>Tech2U Savannah ("we", "our", or "us") develops <strong>TradeQuest: Candlestick Trading Bible & Trainer</strong> (Package ID: <code>com.tech2u.tradequest</code>). We believe privacy is a fundamental human right. TradeQuest is engineered from the ground up as an <strong>offline-first, zero-account application</strong>.</p>
     <div class="highlight-box">
-      <p><strong>Core Privacy Guarantee:</strong> TradeQuest does not require you to create an account, sign in, or provide your name, email address, phone number, or financial credentials. All curriculum lessons, chart datasets, and progress records remain strictly on your local device.</p>
+      <p><strong>Core Privacy Guarantee:</strong> TradeQuest does not require you to create an account, sign in, or provide your name, email address, phone number, or financial credentials. All curriculum lessons, chart datasets, and progress records remain on your device. The app shows ads through Google AdMob, which does process some device data, as described in sections 2 and 5.</p>
     </div>
   </section>
 
   <section id="s2">
-    <h2><span class="section-num">2</span>Information We Do Not Collect</h2>
-    <p>We do not harvest, monetize, or transmit personal data. Specifically, TradeQuest <strong>NEVER</strong> collects or accesses:</p>
+    <h2><span class="section-num">2</span>Information We Do and Do Not Collect</h2>
+    <p>Tech2U Savannah does not run servers that receive your data. The app does include the Google Mobile Ads (AdMob) SDK. To show and measure ads and prevent fraud, <strong>Google may collect and process</strong>:</p>
     <ul>
-      <li><strong>Personally Identifiable Information (PII):</strong> No names, email addresses, physical addresses, or phone numbers.</li>
-      <li><strong>Financial Accounts or Credentials:</strong> No bank accounts, credit card numbers, MT4/MT5 login credentials, or broker passwords. TradeQuest is an educational trainer and never connects to real trading accounts.</li>
-      <li><strong>Biometric Data:</strong> No fingerprint, facial geometry, or voice recognition data.</li>
-      <li><strong>Precise Location Data:</strong> No GPS or location sensor access.</li>
-      <li><strong>Contacts, Microphone, Camera, or Files:</strong> No access to your address book, media library, microphone, or camera.</li>
+      <li><strong>Device or other identifiers</strong>, such as the Android advertising ID.</li>
+      <li><strong>IP address</strong>, which can be used to estimate a general location.</li>
+      <li><strong>App and ad interactions</strong>, such as app launches, ad views and taps.</li>
+      <li><strong>Diagnostic information</strong> about the app and the ad SDK's performance.</li>
+    </ul>
+    <p>TradeQuest does <strong>not</strong> ask for or access:</p>
+    <ul>
+      <li>Your name, email address, postal address or phone number.</li>
+      <li>Bank accounts, card numbers, MT4/MT5 logins or broker passwords. The app never connects to real trading accounts.</li>
+      <li>Biometric data, GPS location, contacts, microphone, camera or personal files.</li>
     </ul>
   </section>
 
@@ -89,9 +94,10 @@
       <li>Completed lessons and exercise mastery across all 6 Worlds.</li>
       <li>Current daily streak count and total Experience Points (XP).</li>
       <li>Discipline Scores and simulated practice trade outcomes in the Replay Arena.</li>
+      <li>Remaining hearts and the time of the next free refill.</li>
       <li>Theme preference (Light, Dark, or System) and tutorial status.</li>
     </ul>
-    <p>This data never leaves your device and is erased automatically if you uninstall the application or clear app storage through your Android settings.</p>
+    <p>We do not send this data anywhere. It is erased automatically if you uninstall the application or clear app storage through your Android settings.</p>
   </section>
 
   <section id="s4">
@@ -100,47 +106,53 @@
     
     <div class="card">
       <span class="perm-name">android.permission.INTERNET</span>
-      <p>Allows the app to fetch Google AdMob advertisements (for free-tier users) and verify Google Play Billing for the one-time TradeQuest Pro upgrade.</p>
+      <p>Allows the app to load Google AdMob ads and check your ad consent status.</p>
     </div>
 
     <div class="card">
       <span class="perm-name">android.permission.ACCESS_NETWORK_STATE</span>
-      <p>Enables the app to monitor network availability before requesting ad assets or initiating in-app purchases, ensuring graceful offline operation.</p>
+      <p>Enables the app to monitor network availability before requesting ads, so that it keeps working offline.</p>
     </div>
 
     <div class="card">
       <span class="perm-name">com.android.vending.BILLING</span>
-      <p>Facilitates non-consumable in-app purchase transactions securely through Google Play's native billing infrastructure.</p>
+      <p>Included by the Google Play Billing library. The app does not currently offer any purchases.</p>
+    </div>
+
+    <div class="card">
+      <span class="perm-name">com.google.android.gms.permission.AD_ID</span>
+      <p>Lets the Google Mobile Ads SDK read the advertising ID. You can reset or delete this ID in your Android settings.</p>
     </div>
   </section>
 
   <section id="s5">
     <h2><span class="section-num">5</span>Advertising & Google UMP Consent Framework</h2>
-    <p>TradeQuest is free to download and use. To fund continued development, free-tier users may encounter occasional Google AdMob interstitial ads (at natural lesson completion boundaries only) or optional rewarded ads (to voluntarily restore hearts).</p>
+    <p>TradeQuest is free to download and use. It is funded by ads from <strong>Google AdMob</strong>, which appear in three forms:</p>
+    <ul>
+      <li><strong>Banner ads</strong> on the Learn and Library tabs and on lesson pages.</li>
+      <li><strong>Full-screen (interstitial) ads</strong> at natural breaks: after some completed lessons and after some Replay Arena sessions.</li>
+      <li><strong>Rewarded ads</strong>, which play only if you choose to watch one to refill hearts. Hearts also refill free after a waiting period once they run out.</li>
+    </ul>
+    <p>Google and its advertising partners may use the data listed in section 2 to show personalized or non-personalized ads, depending on your consent choices and location.</p>
     
     <h3>Regulatory Compliance (EU GDPR, UK GDPR, Swiss DPA, US CCPA/CPRA)</h3>
-    <p>We integrate the <strong>Google User Messaging Platform (UMP) SDK</strong> certified by the Interactive Advertising Bureau (IAB) Europe Transparency and Consent Framework (TCF v2.2):</p>
+    <p>We use the <strong>Google User Messaging Platform (UMP)</strong> to ask for and record consent. The app does not request ads until UMP reports that it may:</p>
     <ul>
-      <li><strong>Explicit Consent:</strong> Users in the European Economic Area (EEA), the United Kingdom, and Switzerland are presented with a consent dialog prior to receiving personalized ads.</li>
-      <li><strong>Consent Revocation:</strong> You have the right to withdraw or modify your consent preferences at any time. An on-demand "Consent Preferences" option is provided inside the app's <em>More</em> tab.</li>
-      <li><strong>Non-Personalized Ads:</strong> If consent is declined, only contextual, non-personalized ads are served.</li>
+      <li><strong>Explicit Consent:</strong> Users in the European Economic Area (EEA), the United Kingdom, and Switzerland are asked for consent before the app requests ads.</li>
+      <li><strong>Consent Revocation:</strong> You have the right to withdraw or modify your consent preferences at any time. Open <em>More</em> &rarr; <em>Privacy &amp; Consent Preferences</em> in the app.</li>
+      <li><strong>Non-Personalized Ads:</strong> If you decline personalized ads, Google may still show non-personalized or limited ads where the law allows, or no ads.</li>
     </ul>
     <p>For more details on Google's privacy practices, please review <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener" style="color: #38bdf8;">Google's Advertising Privacy & Terms</a>.</p>
   </section>
 
   <section id="s6">
-    <h2><span class="section-num">6</span>In-App Purchases (TradeQuest Pro)</h2>
-    <p>Users can upgrade to <strong>TradeQuest Pro</strong> via a one-time in-app purchase. TradeQuest Pro permanently removes all advertisements and provides unlimited hearts. All purchase transactions are processed exclusively by Google Play. Tech2U Savannah never sees or stores your payment card or billing information.</p>
+    <h2><span class="section-num">6</span>In-App Purchases</h2>
+    <p>TradeQuest does not currently offer any in-app purchases. All lessons and tools are free. If this changes, we will update this policy first. Payments would be processed by Google Play, and we would never see your card details.</p>
   </section>
 
   <section id="s7">
-    <h2><span class="section-num">7</span>External Partner Broker Links (Affiliate Transparency)</h2>
-    <p>The <em>More</em> tab provides educational referral links to selected regulated brokerage partners (such as HFM and Pepperstone) to assist graduating students seeking reputable platforms. In accordance with global consumer protection standards:</p>
-    <ul>
-      <li><strong>Full Disclosure:</strong> These are outbound affiliate links. Tech2U Savannah may earn a referral commission at no additional cost to you if you choose to open an account.</li>
-      <li><strong>Zero Integration:</strong> TradeQuest is not a broker, does not handle customer funds, does not collect brokerage account numbers, and does not provide trade execution services. Tapping a broker link launches an external web browser.</li>
-      <li><strong>Regulatory Verification:</strong> We strongly encourage users to independently verify broker licensing with their local regulatory body (such as the CMA in Kenya, the FCA in the UK, or ASIC in Australia). Broker availability varies by jurisdiction.</li>
-    </ul>
+    <h2><span class="section-num">7</span>External Links</h2>
+    <p>The <em>More</em> tab links to this policy and to Tech2U Savannah's other apps on Google Play. The app contains no broker links, affiliate links or sponsored recommendations of our own. Ads shown by Google AdMob may link to third-party sites with their own privacy policies.</p>
   </section>
 
   <section id="s8">
@@ -159,9 +171,9 @@
     <h2><span class="section-num">10</span>Global Privacy Rights (GDPR, UK GDPR, CCPA/CPRA)</h2>
     <p>Depending on your residency, you may have specific privacy rights regarding your data:</p>
     <ul>
-      <li><strong>Right of Access & Portability:</strong> Since all user data is stored locally in SQLite on your device, you have complete ownership and access to your data at all times.</li>
-      <li><strong>Right of Erasure (Right to be Forgotten):</strong> You can instantly delete all data by clearing the app data in Android Settings or uninstalling the app.</li>
-      <li><strong>Right to Opt-Out of Sale or Sharing (CCPA):</strong> We do not sell your personal data. Advertising opt-outs can be configured via Google Ads Settings or device-level ad tracking toggles.</li>
+      <li><strong>Right of Access & Portability:</strong> Your learning progress is stored only on your device. For data held by Google, use the tools in your Google Account.</li>
+      <li><strong>Right of Erasure (Right to be Forgotten):</strong> Clear the app data in Android Settings or uninstall the app to delete your progress. This does not delete data Google already holds.</li>
+      <li><strong>Right to Opt-Out of Sale or Sharing (CCPA):</strong> We do not sell your data for money. Sharing identifiers with Google for personalized ads may count as "sharing" under some US state laws. You can opt out in the app's consent preferences where offered, in Google's ad settings, or by deleting your advertising ID in Android settings.</li>
     </ul>
   </section>
 
