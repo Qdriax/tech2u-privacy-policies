@@ -1,10 +1,10 @@
 {
-  "ratePackVersion": "KE-2026.12",
-  "releaseDate": "2026-10-01T00:00:00.000Z",
+  "ratePackVersion": "KE-2027.03",
+  "releaseDate": "2027-01-01T14:31:20.000Z",
   "country": "Kenya",
   "currency": "KES",
-  "description": "Kenya Construction Benchmark Rates Q4 2026 (Verified Bamburi, Ndarugu, Devki)",
-  "signature": "sha256-01bad46b6ad4a98b098202afa2019c902bc7fcceb95594dabf0823183f40a7fd",
+  "description": "Kenya Construction Benchmark Rates (KE-2027.03)",
+  "signature": "sha256-59f9057858f0a78b969b50e53046f6c0ebddb8e019f0c9f65094a9a9c12f72c0",
   "rates": [
     {
       "id": "r_cement",
@@ -15,7 +15,7 @@
       "baselinePrice": 790.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_sand",
@@ -26,7 +26,7 @@
       "baselinePrice": 2350.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_ballast",
@@ -37,7 +37,7 @@
       "baselinePrice": 2500.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_concrete_m3",
@@ -48,7 +48,7 @@
       "baselinePrice": 14800.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_block_200",
@@ -59,7 +59,7 @@
       "baselinePrice": 78.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_block_150",
@@ -70,7 +70,7 @@
       "baselinePrice": 68.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_stone_9",
@@ -81,7 +81,7 @@
       "baselinePrice": 72.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_mortar",
@@ -92,7 +92,7 @@
       "baselinePrice": 6400.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_steel_y12",
@@ -103,7 +103,7 @@
       "baselinePrice": 195.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_steel_y10",
@@ -114,7 +114,7 @@
       "baselinePrice": 200.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_steel_y16",
@@ -125,7 +125,7 @@
       "baselinePrice": 190.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_steel_y8",
@@ -136,7 +136,7 @@
       "baselinePrice": 210.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_binding_wire",
@@ -147,7 +147,7 @@
       "baselinePrice": 230.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_formwork",
@@ -158,7 +158,7 @@
       "baselinePrice": 2600.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_excavation",
@@ -169,7 +169,7 @@
       "baselinePrice": 1250.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_hardcore",
@@ -180,7 +180,7 @@
       "baselinePrice": 2900.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_dpc",
@@ -191,7 +191,7 @@
       "baselinePrice": 1450.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_mabati_box",
@@ -202,7 +202,7 @@
       "baselinePrice": 1520.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_mabati_corr",
@@ -213,7 +213,7 @@
       "baselinePrice": 1100.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_roof_timber",
@@ -224,7 +224,7 @@
       "baselinePrice": 175.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_roof_nails",
@@ -235,7 +235,7 @@
       "baselinePrice": 295.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_floor_tiles",
@@ -246,7 +246,7 @@
       "baselinePrice": 1650.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_wall_tiles",
@@ -257,7 +257,7 @@
       "baselinePrice": 1850.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_tile_adhesive",
@@ -268,7 +268,7 @@
       "baselinePrice": 880.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_paint_undercoat",
@@ -279,7 +279,7 @@
       "baselinePrice": 5800.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_paint_vinyl",
@@ -290,7 +290,7 @@
       "baselinePrice": 9600.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_labour_block",
@@ -301,7 +301,7 @@
       "baselinePrice": 8500.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_labour_fundi",
@@ -312,7 +312,7 @@
       "baselinePrice": 1900.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_labour_casual",
@@ -323,7 +323,7 @@
       "baselinePrice": 900.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_labour_roof",
@@ -334,7 +334,7 @@
       "baselinePrice": 5350.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_transport",
@@ -345,7 +345,7 @@
       "baselinePrice": 7800.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     },
     {
       "id": "r_solar_cable",
@@ -356,7 +356,7 @@
       "baselinePrice": 8500.0,
       "source": "Kenya Construction Benchmark Q4 2026",
       "verifiedStatus": "verified",
-      "lastUpdated": "2026-10-01T00:00:00.000Z"
+      "lastUpdated": "2027-01-01T14:31:20.000Z"
     }
   ],
   "counties": [
